@@ -13,8 +13,9 @@ Minimal example:
 ```
 
 A link back to bloodmallet.com is highly appreciated. And check out the options presented to support this project.
-[Patreon](https://www.patreon.com/bloodmallet)
-[PayPal](https://www.paypal.me/bloodmallet)
+
+- [Patreon](https://www.patreon.com/bloodmallet) 
+- [PayPal](https://www.paypal.me/bloodmallet)
 
 ## External requirements
 
