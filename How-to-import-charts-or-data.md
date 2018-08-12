@@ -32,6 +32,7 @@ Creates a patchwerk trinkets chart with data for elemental shamans.
 <script src="https://bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
 ```
 
+![Minimal Example image](https://user-images.githubusercontent.com/9075987/44001839-8c898cfa-9e39-11e8-8bff-1e42c7a5f047.png)
 
 ## Maximal example
 Creates an identical chart to the minimal example above.
