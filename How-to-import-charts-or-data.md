@@ -1,11 +1,7 @@
-## Experimental! Experimental! Experimental! Experimental!
+# Experimental! Experimental! Experimental! Experimental!
 
 Welcome! 
 And let me tell you right away, that I'm excited to greet you here. I love this feature and welcome any feedback about it.
-
-## Including a chart from bloodmallet.com in a page
-
-This feature is development right now, so things might change quite heavily. If you have feature requests, let me know.
 
 ## Requirements
 
@@ -59,82 +55,98 @@ Creates an identical chart to the minimal example above.
 
 ## Scheme
 
-### Required in each div
-- id="[some-unique-id]"
-> Whatever you like, but it must be unique within the page.
-- class="bloodmallet_chart" 
-> The script looks for this class.
-- data-wow-class="[wow_class]"
-> World of Warcraft Class
-- data-wow-spec="[wow_spec]"
-> World of Warcraft Spec
+### Required: id="[some-unique-id]"
+> Whatever you like, but it must be unique within the page and a single string without spaces.
 
-### Optional
-- data-chart-engine="[chart_engine]"
-> The chart lib you're using.
-- data-tooltip-engine="[tooltip_engine]"
-> Tooltip generator you're using.
-- data-type="[data_type]"
-> Data type (trinkets, azerite_traits...)
-- data-fight-style="[fight_style]"
-> SimulationCraft fight style
-- data-entries="[number]"
-> How many entries should be shown.
-- data-background-color="[color]"
-> Background color of the chart and its elements.
-- data-font-color="[color]"
-> Primary font color
-- data-axis-color="[color]"
-> Axis color
+### Required: class="bloodmallet_chart" 
+> You NEED to add `bloodmallet_chart` as the class of your element, or else no chart will be added into it.
 
-## [placeholder] explanations
+### Required: data-wow-class="[wow_class]"
+> Valid input is any World of Warcraft Class name written in lower case and with underscores instead of spaces.
 
-### [chart_engine] options
-What chart rendering libs are supported?
-- highcharts - default (currently live highcharts version)
-- highcharts_old (highcharts 4.1, read the warning below)
+Examples for [wow_class]:
+- death_knight
+- hunter
+- priest
 
-`highcharts_old` has some minor style problems. Try it out and ideally provide a pull request to improve the importer.
+### Required: data-wow-spec="[wow_spec]"
+> Valid input is any World of Warcraft Spec name written in lower case and with underscores instead of spaces. (Pay attention to the correct wow_class and wow_spec combination.)
 
-### [tooltip_engine] options
-What kind of links should be generated to allow tooltips?
-- wowhead - default
+Examples for [wow_spec]:
+- blood
+- beast_mastery
+- shadow
+
+---
+
+### Optional: data-chart-engine="[chart_engine]"
+> Chart lib you want to use to render the chart.
+
+Valid input for [chart_engine] / currently supported:
+- highcharts - **default** (latest release version)
+- highcharts_old (~4.1)
+
+### Optional: data-tooltip-engine="[tooltip_engine]"
+> Determines how the links of items and spell are generated.
+
+Valid input for [tooltip_engine] / currently supported:
+- wowhead - **default**
 - wowdb
-- none
+- none (plain text)
 
-### [data_type] options
-What type of data should the chart show?
-- trinkets - default
+### Optional: data-type="[data_type]"
+> Determines what data is loaded and therefore shown in the chart.
+
+Valid input for [data_type]:
+- trinkets - **default**
 - azerite_items_chest
 - azerite_items_head
 - azerite_items_shoulders
 - azerite_traits_itemlevel
 - azerite_traits_stacking
 
-### [fight_style] options
-What Fightstyle should be used for the chart?
-- patchwerk - default
+
+### Optional: data-fight-style="[fight_style]"
+> SimulationCraft fight style used for the data generation and therefore for the chart.
+
+Valid input for [fight_style]:
+- patchwerk - **default**
 - hecticaddcleave
 
-### [wow_class] examples
-About which World of Warcraft class the chart be?
-- death_knight
-- demon_hunter
-- ...
+### Optional: data-entries="[number]"
+> Determines the number of entries in the chart. 
 
-### [wow_spec] examples
-About which World of Warcraft spec of the given class should the chart be?
-- blood
-- frost
-- unholy
-- havoc
-- vengeance
-- ...
+Default: 7
 
-### [color] examples
-You want to apply your own colors? Go ahead:
-- red
-- #343a40
+### Optional: data-background-color="[color]"
+> Background color of the chart and its elements
+
+Default: #343a40
+
+Examples for [color]:
+- brown
+- #eee
+- #a3a3a3
+
+### Optional: data-font-color="[color]"
+> Font color of most of the elements
+
+Default: #f8f9fa
+
+Examples for [color]:
+- brown
+- #eee
+- #a3a3a3
+
+### Optional: data-axis-color="[color]"
+> Axis color and axis description color
+
+Default: #828282
+
+Examples for [color]:
+- brown
+- #eee
+- #a3a3a3
 
 
 ## Getting data from bloodmallet.com
