@@ -13,16 +13,16 @@ This feature is development right now, so things might change quite heavily. If 
 - include Highcharts script before this script (see Minimal example)
 - add the class `bloodmallet_chart` to a `<div>` of your choice (see Scheme for more information)
 
-
 A link back to bloodmallet.com is not required but **highly appreciated**. You can also check out how to support this project:
 - [Patreon](https://www.patreon.com/bloodmallet) 
 - [PayPal](https://www.paypal.me/bloodmallet)
+
 
 ## Minimal example
 Creates a patchwerk trinkets chart with data for elemental shamans.
 ```html
 <div 
-  id="unique-id" 
+  id="unique-id-1" 
   class="bloodmallet_chart" 
   data-wow-class="shaman" 
   data-wow-spec="elemental"
@@ -32,7 +32,8 @@ Creates a patchwerk trinkets chart with data for elemental shamans.
 <script src="https://bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
 ```
 
-## Maximum example
+
+## Maximal example
 Creates an identical chart to the minimal example above.
 ```html
 <div 
@@ -41,32 +42,49 @@ Creates an identical chart to the minimal example above.
   data-wow-class="shaman" 
   data-wow-spec="elemental" 
   data-chart-engine="highcharts"
-  data-tooltip-engine="wowdb"
+  data-tooltip-engine="wowhead"
   data-type="trinkets"
   data-fight-style="patchwerk"
+  data-entries="7"
   data-background-color="#343a40" 
   data-font-color="#f8f9fa" 
+  data-axis-color="#828282"
 >Loading...</div>
 
 <script src="https://code.highcharts.com/highcharts.js"></script>
 <script src="https://bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
 ```
 
+
 ## Scheme
 
 ### Required in each div
 - id="[some-unique-id]"
+> Whatever you like, but it must be unique within the page.
 - class="bloodmallet_chart" 
+> The script looks for this class.
 - data-wow-class="[wow_class]"
+> World of Warcraft Class
 - data-wow-spec="[wow_spec]"
+> World of Warcraft Spec
 
 ### Optional
 - data-chart-engine="[chart_engine]"
+> The chart lib you're using.
 - data-tooltip-engine="[tooltip_engine]"
+> Tooltip generator you're using.
 - data-type="[data_type]"
+> Data type (trinkets, azerite_traits...)
 - data-fight-style="[fight_style]"
+> SimulationCraft fight style
+- data-entries="[number]"
+> How many entries should be shown.
 - data-background-color="[color]"
+> Background color of the chart and its elements.
 - data-font-color="[color]"
+> Primary font color
+- data-axis-color="[color]"
+> Axis color
 
 ## [placeholder] explanations
 
@@ -75,7 +93,7 @@ What chart rendering libs are supported?
 - highcharts - default (currently live highcharts version)
 - highcharts_old (highcharts 4.1, read the warning below)
 
-`highcharts_old` does not apply the styling from `data-background-color` and `data-font-color`. In addition, some minor styles might be broken. Try it out and  ideally provide a pull request to improve the importer.
+`highcharts_old` has some minor style problems. Try it out and ideally provide a pull request to improve the importer.
 
 ### [tooltip_engine] options
 What kind of links should be generated to allow tooltips?
@@ -116,6 +134,7 @@ About which World of Warcraft spec of the given class should the chart be?
 You want to apply your own colors? Go ahead:
 - red
 - #343a40
+
 
 ## Getting data from bloodmallet.com
 All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository.
