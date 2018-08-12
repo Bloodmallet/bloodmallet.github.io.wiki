@@ -40,11 +40,12 @@ Creates an identical chart to the minimal example above.
   class="bloodmallet_chart" 
   data-wow-class="shaman" 
   data-wow-spec="elemental" 
-  data-fight-style="patchwerk"
+  data-chart-engine="highcharts"
+  data-tooltip-engine="wowdb"
   data-type="trinkets"
+  data-fight-style="patchwerk"
   data-background-color="#343a40" 
   data-font-color="#f8f9fa" 
-  data-tooltip-engine="wowdb"
 >Loading...</div>
 
 <script src="https://code.highcharts.com/highcharts.js"></script>
@@ -60,13 +61,27 @@ Creates an identical chart to the minimal example above.
 - data-wow-spec="[wow_spec]"
 
 ### Optional
+- data-chart-engine="[chart_engine]"
+- data-tooltip-engine="[tooltip_engine]"
 - data-type="[data_type]"
 - data-fight-style="[fight_style]"
-- data-tooltip-engine="[tooltip_engine]"
 - data-background-color="[color]"
 - data-font-color="[color]"
 
 ## [placeholder] explanations
+
+### [chart_engine] options
+What chart rendering libs are supported?
+- highcharts - default (currently live highcharts version)
+- highcharts_old (highcharts 4.1, read the warning below)
+
+`highcharts_old` does not apply the styling from `data-background-color` and `data-font-color`. In addition, some minor styles might be broken. Try it out and  ideally provide a pull request to improve the importer.
+
+### [tooltip_engine] options
+What kind of links should be generated to allow tooltips?
+- wowhead - default
+- wowdb
+- none
 
 ### [data_type] options
 What type of data should the chart show?
@@ -96,12 +111,6 @@ About which World of Warcraft spec of the given class should the chart be?
 - havoc
 - vengeance
 - ...
-
-### [tooltip_engine] options
-What kind of links should be generated to allow tooltips?
-- wowhead - default
-- wowdb
-- none
 
 ### [color] examples
 You want to apply your own colors? Go ahead:
