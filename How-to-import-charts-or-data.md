@@ -1,4 +1,4 @@
-# Experimental! Experimental! Experimental! Experimental!
+# BETA! BETA! BETA! BETA!
 
 Welcome! 
 And let me tell you right away, that I'm excited to greet you here. I love this feature and welcome any feedback about it.
@@ -9,7 +9,7 @@ And let me tell you right away, that I'm excited to greet you here. I love this 
 - include Highcharts script before this script (see Minimal example)
 - add the class `bloodmallet_chart` to a `<div>` of your choice (see Scheme for more information)
 
-A link back to bloodmallet.com is not required but **highly appreciated**. You can also check out how to support this project:
+A link back to bloodmallet.com is not required but **highly appreciated**. You can also check out these options to support this project:
 - [Patreon](https://www.patreon.com/bloodmallet) 
 - [PayPal](https://www.paypal.me/bloodmallet)
 
@@ -150,4 +150,4 @@ Examples for [color]:
 
 
 ## Getting data from bloodmallet.com
-All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository.
+All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.
