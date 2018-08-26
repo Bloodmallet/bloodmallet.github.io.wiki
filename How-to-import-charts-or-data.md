@@ -41,6 +41,7 @@ Creates an identical chart to the minimal example above.
   data-chart-engine="highcharts"
   data-tooltip-engine="wowhead"
   data-type="trinkets"
+  data-azerite-tier="all"
   data-fight-style="patchwerk"
   data-entries="7"
   data-background-color="#343a40" 
@@ -82,14 +83,14 @@ Examples for [wow_spec]:
 ### Optional: data-chart-engine="[chart_engine]"
 > Chart lib you want to use to render the chart.
 
-Valid input for [chart_engine] / currently supported:
+Valid input for [chart_engine]:
 - highcharts - **default** (latest release version)
 - highcharts_old (~4.1)
 
 ### Optional: data-tooltip-engine="[tooltip_engine]"
 > Determines how the links of items and spell are generated.
 
-Valid input for [tooltip_engine] / currently supported:
+Valid input for [tooltip_engine]:
 - wowhead - **default**
 - wowdb
 - none (plain text)
@@ -99,12 +100,19 @@ Valid input for [tooltip_engine] / currently supported:
 
 Valid input for [data_type]:
 - trinkets - **default**
-- azerite_items_chest
+- azerite_items_chest - 
 - azerite_items_head
 - azerite_items_shoulders
-- azerite_traits_itemlevel
-- azerite_traits_stacking
+- azerite_traits_itemlevel - different itemlevels, same number of traits (one)
+- azerite_traits_stacking - same itemlevels (raid mythic itemlevel), different number of traits
 
+### Optional: data-azerite-tier="[tier]"
+> Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
+
+Valid input for [tier]:
+- all - **default** hows all traits in one chart
+- 1 - tier 1 (outer ring) traits only
+- 2 - tier 2 (next to outer ring) traits only
 
 ### Optional: data-fight-style="[fight_style]"
 > SimulationCraft fight style used for the data generation and therefore for the chart.
