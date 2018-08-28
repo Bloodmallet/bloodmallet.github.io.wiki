@@ -100,11 +100,12 @@ Valid input for [tooltip_engine]:
 
 Valid input for [data_type]:
 - trinkets - **default**
-- azerite_items_chest - 
+- azerite_items_chest
 - azerite_items_head
 - azerite_items_shoulders
 - azerite_traits_itemlevel - different itemlevels, same number of traits (one)
 - azerite_traits_stacking - same itemlevels (raid mythic itemlevel), different number of traits
+- races
 
 ### Optional: data-azerite-tier="[tier]"
 > Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
