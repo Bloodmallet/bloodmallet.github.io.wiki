@@ -1,5 +1,3 @@
-# BETA! BETA! BETA! BETA!
-
 Welcome! 
 And let me tell you right away, that I'm excited to greet you here. I love this feature and welcome any feedback about it.
 
