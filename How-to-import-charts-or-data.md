@@ -112,7 +112,7 @@ Valid input for [data_type]:
 
 Valid input for [tier]:
 - all - **default** hows all traits in one chart
-- 1 - tier 1 (outer ring) traits only
+- 3 - tier 3 (outer ring) traits only (to ensure backwards compatibility "1" will be preserved and handled like "3")
 - 2 - tier 2 (next to outer ring) traits only
 
 ### Optional: data-fight-style="[fight_style]"
