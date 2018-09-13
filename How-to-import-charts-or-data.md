@@ -45,6 +45,7 @@ Creates an identical chart to the minimal example above.
   data-background-color="#343a40" 
   data-font-color="#f8f9fa" 
   data-axis-color="#828282"
+  data-language="en"
 >Loading...</div>
 
 <script src="https://code.highcharts.com/highcharts.js"></script>
@@ -155,6 +156,20 @@ Examples for [color]:
 - #eee
 - #a3a3a3
 
+
+### Optional: data-language="[language]"
+> Set the language of the data names/links. The Title and Legend of the chart are currently not translated.
+
+Valid input for [language]:
+- cn - Chinese
+- de - German
+- en - English **default**
+- es - Spanish
+- fr - French
+- it - Italian
+- ko - Korean
+- pt - Portuguese
+- ru - Russian
 
 ## Getting data from bloodmallet.com
 All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.
