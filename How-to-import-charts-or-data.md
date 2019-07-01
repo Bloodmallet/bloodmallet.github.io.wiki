@@ -105,6 +105,7 @@ Valid input for [data_type]:
 - azerite_traits_itemlevel - different itemlevels, same number of traits (one)
 - azerite_traits_stacking - same itemlevels (raid mythic itemlevel), different number of traits
 - races
+- essences
 
 ### Optional: data-azerite-tier="[tier]"
 > Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
@@ -170,6 +171,15 @@ Valid input for [language]:
 - ko - Korean
 - pt - Portuguese
 - ru - Russian
+
+### Optional: data-filter-[filter]="[value];[value]"
+> Presents an opt-out filter. Whatever you add to this selected filter will **NOT** be in the chart.
+
+Valid input for [filter]:
+- essence-types
+    - combined - will remove the major and minor combined values
+    - minor - will remove the minor only values
+
 
 ## Getting data from bloodmallet.com
 All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.
