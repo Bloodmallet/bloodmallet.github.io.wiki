@@ -170,7 +170,7 @@ Valid input for [language]:
 - ru - Russian
 
 ### Optional: data-filter-[filter]="[value];[value]"
-> Presents an opt-out filter. Whatever you add to this selected filter will **NOT** be in the chart.
+> Presents a blacklist (opt-out) filter. Whatever you add to this selected filter will **NOT** be in the chart.
 
 Valid input for [filter]:
 - essence-types
