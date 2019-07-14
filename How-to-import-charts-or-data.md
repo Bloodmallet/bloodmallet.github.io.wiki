@@ -5,7 +5,7 @@ And let me tell you right away, that I'm excited to greet you here. I love this 
 
 - Highcharts license on your end (if your website is a commercial one)
 - include Highcharts script before this script (see Minimal example)
-- add the class `bloodmallet_chart` to a `<div>` of your choice (see Scheme for more information)
+- add the attribute `data-bloodmallet="chart"` **OR** the css class `bloodmallet_chart` to a `<div>` of your choice (see Scheme for more information)
 
 A link back to bloodmallet.com is not required but **highly appreciated**. You can also check out these options to support this project:
 - [Patreon](https://www.patreon.com/bloodmallet) 
@@ -17,7 +17,7 @@ Creates a patchwerk trinkets chart with data for elemental shamans.
 ```html
 <div 
   id="unique-id-1" 
-  class="bloodmallet_chart" 
+  data-bloodmallet="chart"
   data-wow-class="shaman" 
   data-wow-spec="elemental"
 >Loading...</div>
@@ -55,11 +55,8 @@ Creates an identical chart to the minimal example above.
 
 ## Scheme
 
-### Required: id="[some-unique-id]"
-> Whatever you like, but it must be unique within the page and a single string without spaces.
-
-### Required: class="bloodmallet_chart" 
-> You NEED to add `bloodmallet_chart` as the class of your element, or else no chart will be added into it.
+### Required: data-bloodmallet="chart" **OR** css class="bloodmallet_chart" 
+> You NEED to add either of the two. The importer looks for these and if neither can be found, no chart is added.
 
 ### Required: data-wow-class="[wow_class]"
 > Valid input is any World of Warcraft Class name written in lower case and with underscores instead of spaces.
