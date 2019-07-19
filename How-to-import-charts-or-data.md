@@ -103,6 +103,7 @@ Valid input for [data_type]:
 - azerite_traits_stacking - same itemlevels (raid mythic itemlevel), different number of traits
 - races
 - essences
+- essence_combinations
 
 ### Optional: data-azerite-tier="[tier]"
 > Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
