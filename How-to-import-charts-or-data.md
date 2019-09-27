@@ -186,12 +186,12 @@ import React, { Component } from 'react';
 
 class BloodmalletChart extends Component {
 
-    componentDidMount = () => {
+    componentDidMount() {
         // bloodmallet_chart_import() is provided by the bloodmallet_chart_import script
         window.bloodmallet_chart_import();
     }
 
-    render () {
+    render() {
         return (
             <div 
             id="unique-id-1" 
