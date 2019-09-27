@@ -178,6 +178,36 @@ Valid input for [filter]:
     - combined - will remove the major and minor combined values
     - minor - will remove the minor only values
 
+## React Component Example
+Make sure to have the required scripts already loaded (highcharts and bloodmallet_chart_import).
+
+```ts
+import React, { Component } from 'react';
+
+class BloodmalletChart extends Component {
+
+    componentDidMount = () => {
+        // bloodmallet_chart_import() is provided by the bloodmallet_chart_import script
+        window.bloodmallet_chart_import();
+    }
+
+    render () {
+        return (
+            <div 
+            id="unique-id-1" 
+            data-bloodmallet="chart"
+            data-wow-class="shaman" 
+            data-wow-spec="elemental"
+            >Loading...</div>
+        )
+    }
+}
+
+export default BloodmalletChart
+```
+Example was provided by `KryoUS` (Discord). Thank you very much!
+
+If you have examples for Angular and Vue, let me know. I'll gladly add them.
 
 ## Getting data from bloodmallet.com
 All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.
