@@ -104,6 +104,7 @@ Valid input for [data_type]:
 - races
 - essences
 - essence_combinations
+- corruptions
 
 ### Optional: data-azerite-tier="[tier]"
 > Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
@@ -177,6 +178,14 @@ Valid input for [filter]:
 - essence-types
     - combined - will remove the major and minor combined values
     - minor - will remove the minor only values
+
+### Optional: data-corruption-representation="[representation]"
+> Determines in which way corruptions are presented in the chart.
+
+Valid input for [representation]:
+- dps - **default** - stacked chart
+- dps/rating - each corruption and rank has its own bar; dps divided by corruption rating of the corruption
+
 
 ## React Component Example
 Make sure to have the required scripts already loaded (highcharts and bloodmallet_chart_import).
