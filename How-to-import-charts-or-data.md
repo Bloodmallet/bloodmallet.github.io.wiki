@@ -11,6 +11,18 @@ A link back to bloodmallet.com is not required but **highly appreciated**. You c
 - [Patreon](https://www.patreon.com/bloodmallet) 
 - [PayPal](https://www.paypal.me/bloodmallet)
 
+## Warning
+There are two different importers now. One for the current live data you find at [bloodmallet.com](https://bloodmallet.com) and another one for legacy information regarding Battle for Azeroth at [bfa.bloodmallet.com](https://bfa.bloodmallet.com). Therefore your script import determines what data you get. `js/bloodmallet_chart_import.min.js` as path stays identical.
+
+#### Live
+```html
+<script src="https://bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
+```
+
+#### Battle for Azeroth (BfA)
+```html
+<script src="https://bfa.bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
+```
 
 ## Minimal example
 Creates a patchwerk trinkets chart with data for elemental shamans.
@@ -96,17 +108,21 @@ Valid input for [tooltip_engine]:
 
 Valid input for [data_type]:
 - trinkets - **default**
-- azerite_items_chest
-- azerite_items_head
-- azerite_items_shoulders
-- azerite_traits_itemlevel - different itemlevels, same number of traits (one)
-- azerite_traits_stacking - same itemlevels (raid mythic itemlevel), different number of traits
 - races
-- essences
-- essence_combinations
-- corruptions
+- conduits
+- legendaries
+- secondary_distributions
+- soul_binds
+- azerite_items_chest (BfA only)
+- azerite_items_head (BfA only)
+- azerite_items_shoulders (BfA only)
+- azerite_traits_itemlevel (BfA only) - different itemlevels, same number of traits (one)
+- azerite_traits_stacking (BfA only) - same itemlevels (raid mythic itemlevel), different number of traits
+- essences (BfA only)
+- essence_combinations (BfA only)
+- corruptions (BfA only)
 
-### Optional: data-azerite-tier="[tier]"
+### Optional: data-azerite-tier="[tier]" (BfA only)
 > Determines which azerite tiers will be shown for `azerite_traits_itemlevel` and `azerite_traits_stacking`.
 
 Valid input for [tier]:
@@ -175,11 +191,11 @@ Valid input for [language]:
 > Presents a blacklist (opt-out) filter. Whatever you add to this selected filter will **NOT** be in the chart.
 
 Valid input for [filter]:
-- essence-types
+- essence-types (BfA only)
     - combined - will remove the major and minor combined values
     - minor - will remove the minor only values
 
-### Optional: data-corruption-representation="[representation]"
+### Optional: data-corruption-representation="[representation]" (BfA only)
 > Determines in which way corruptions are presented in the chart.
 
 Valid input for [representation]:
@@ -187,7 +203,7 @@ Valid input for [representation]:
 - dps/rating - each corruption and rank has its own bar; dps divided by corruption rating of the corruption
 
 
-## React Component Example
+## React Component Example (no longer supported. If you're interested, please contact me)
 Make sure to have the required scripts already loaded (highcharts and bloodmallet_chart_import).
 
 ```ts
@@ -214,9 +230,12 @@ class BloodmalletChart extends Component {
 
 export default BloodmalletChart
 ```
-Example was provided by `KryoUS` (Discord). Thank you very much!
+Example was provided by `KryoUS#7947` (Discord). Thank you very much!
 
 If you have examples for Angular and Vue, let me know. I'll gladly add them.
 
 ## Getting data from bloodmallet.com
-All data is public. You can always get it for free from `bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.
+~~All data is public. You can always get it for free from `bfa.bloodmallet.com/json/[data_type]/[file_name].json` or fork this repository. If you have special ideas or suggestions, contact me.~~ Due to backend changes made around the time of Shadowlands prepatch, data is from now on available via the importer only. Please reach out if you miss some chart types. We can and should work together to enable them.
+
+## New backend repository
+The new repository for the website can be found [here](https://github.com/Bloodmallet/bloodmallet_web_frontend).
