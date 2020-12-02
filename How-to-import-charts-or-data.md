@@ -1,3 +1,7 @@
+# Attention
+This wiki is about the Battle for Azeroth importer. For Shadowlands please head to [the new repository](https://github.com/Bloodmallet/bloodmallet_web_frontend/wiki/How-to-import-charts).
+
+
 Welcome! 
 And let me tell you right away, that I'm excited to greet you here. I love this feature and welcome any feedback about it.
 
